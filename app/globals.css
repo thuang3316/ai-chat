@@ -1,26 +1,34 @@
 @import "tailwindcss";
 
+/* Dark theme matching the reference screenshots. Forced dark (no light mode). */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #1f1e1d;
+  --foreground: #ececec;
+  --sidebar: #181715;
+  --panel: #2a2927;
+  --panel-hover: #34322f;
+  --border: #3a3836;
+  --muted: #9b968e;
+  --accent: #d97757;
+  --accent-foreground: #1f1e1d;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-sidebar: var(--sidebar);
+  --color-panel: var(--panel);
+  --color-panel-hover: var(--panel-hover);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
 }
